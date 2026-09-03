@@ -152,23 +152,50 @@ export default function App() {
 
           <div className="bg-white/5 border border-white/10 rounded-[2rem] overflow-hidden grid lg:grid-cols-2">
             <div className="p-10">
-              <h3 className="text-4xl font-bold mb-6">
-                Inventory Management System
-              </h3>
-
-              <p className="text-gray-300 leading-relaxed mb-8">
-                Developed a full-stack inventory management system with CRUD
-                operations, RESTful APIs, database integration, inventory
-                tracking, and responsive UI.
+              <p className="text-cyan-400 uppercase tracking-[0.25em] text-xs mb-3">
+                Featured Project · 2025
               </p>
 
-              <div className="flex flex-wrap gap-3">
+              <h3 className="text-4xl font-bold mb-3">ShopLedger</h3>
+
+              <p className="text-purple-300 font-medium mb-6">
+                Full-stack Shop Inventory & POS Platform
+              </p>
+
+              <p className="text-gray-300 leading-relaxed mb-6">
+                Built a shop operations system with React, ASP.NET Core, and SQL
+                Server for inventory, billing, and subscription-based multi-shop
+                access — not just a stock list, but a counter-ready POS with
+                payments, loans, and SaaS plans.
+              </p>
+
+              <ul className="text-gray-300 text-sm leading-relaxed space-y-2 mb-8 list-disc pl-5">
+                <li>
+                  Product inventory with full CRUD, live stock tracking,
+                  low-stock alerts, and barcode search.
+                </li>
+                <li>
+                  POS-style cart checkout with receipts, customer loans, and
+                  Razorpay payments.
+                </li>
+                <li>
+                  SaaS shop accounts with trial/paid plans, access locking, and
+                  a Super Admin panel.
+                </li>
+                <li>
+                  Secure REST APIs with JWT auth and per-shop data isolation.
+                </li>
+              </ul>
+
+              <div className="flex flex-wrap gap-3 mb-8">
                 {[
                   "React.js",
-                  "Node.js",
-                  "REST API",
-                  "SQL",
-                  "CRUD Operations",
+                  "ASP.NET Core",
+                  "SQL Server",
+                  "JWT",
+                  "Razorpay",
+                  "POS",
+                  "SaaS",
                 ].map((tech) => (
                   <span
                     key={tech}
@@ -178,14 +205,45 @@ export default function App() {
                   </span>
                 ))}
               </div>
+
+              <div className="flex flex-wrap gap-4">
+                <a
+                  href="https://github.com/Divya065/Inventory_Management_Frontend"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-2.5 rounded-xl bg-white text-black font-semibold hover:scale-105 transition"
+                >
+                  GitHub
+                </a>
+                <a
+                  href="https://inventory-management-frontend-khaki.vercel.app"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 transition"
+                >
+                  Live Demo
+                </a>
+              </div>
             </div>
 
-            <div className="p-8 flex items-center justify-center bg-gradient-to-br from-cyan-500/10 to-purple-500/10">
+            <div className="p-8 flex flex-col gap-4 bg-gradient-to-br from-cyan-500/10 to-purple-500/10">
               <img
-                src="/inventory-preview.png"
-                alt="Inventory Management Project"
-                className="rounded-3xl border border-white/10 shadow-2xl"
+                src="/shopledger-dashboard.png"
+                alt="ShopLedger dashboard with sales, stock alerts, and operations"
+                className="rounded-2xl border border-white/10 shadow-2xl w-full"
               />
+              <div className="grid grid-cols-2 gap-4">
+                <img
+                  src="/shopledger-about.png"
+                  alt="ShopLedger about page — catalog, sales, insights, and credit"
+                  className="rounded-2xl border border-white/10 shadow-xl w-full"
+                />
+                <img
+                  src="/shopledger-about-guest.png"
+                  alt="ShopLedger guest about page with sign in and plans"
+                  className="rounded-2xl border border-white/10 shadow-xl w-full"
+                />
+              </div>
             </div>
           </div>
         </div>
